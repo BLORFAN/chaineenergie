@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Chaîne d’Énergie – STI2D</title>
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f7;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+    color:#0b5394;
+}
+
+h2{
+    color:#134f5c;
+    border-left:6px solid #134f5c;
+    padding-left:10px;
+    margin-top:40px;
+}
+
+.diagram{
+    text-align:center;
+    margin:30px 0;
+}
+
+.box{
+    display:inline-block;
+    width:160px;
+    padding:15px 10px;
+    margin:6px;
+    border-radius:12px;
+    font-weight:bold;
+    box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+
+.box i{
+    font-size:30px;
+    display:block;
+    margin-bottom:8px;
+}
+
+.alim{background:#e06666;}
+.dist{background:#f6b26b;}
+.conv{background:#ffd966;}
+.trans{background:#6fa8dc;}
+.act{background:#93c47d;}
+
+.arrow{
+    font-size:26px;
+    margin:0 8px;
+    color:#0b5394;
+}
+
+.example{
+    background:#ffffff;
+    border-left:8px solid #0b5394;
+    padding:20px;
+    border-radius:12px;
+    margin-top:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+ul{
+    margin-left:25px;
+}
+
+.footer{
+    text-align:center;
+    margin-top:50px;
+    font-size:14px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔋 La Chaîne d’Énergie – STI2D</h1>
+
+<h2>1. Structure générale</h2>
+
+<div class="diagram">
+    <span class="box alim">
+        <i class="fa-solid fa-battery-full"></i>
+        ALIMENTER
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box dist">
+        <i class="fa-solid fa-power-off"></i>
+        DISTRIBUER
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box conv">
+        <i class="fa-solid fa-gear"></i>
+        CONVERTIR
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box trans">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        TRANSMETTRE
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box act">
+        <i class="fa-solid fa-bullseye"></i>
+        ACTION
+    </span>
+</div>
+
+<h2>2. Exemple riche : Portail automatique</h2>
+
+<div class="diagram">
+    <span class="box alim">
+        <i class="fa-solid fa-plug-circle-bolt"></i>
+        Réseau 230 V
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box dist">
+        <i class="fa-solid fa-toggle-on"></i>
+        Carte + Relais
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box conv">
+        <i class="fa-solid fa-gear"></i>
+        Moteur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box trans">
+        <i class="fa-solid fa-arrows-left-right"></i>
+        Bras articulé
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box act">
+        <i class="fa-solid fa-door-open"></i>
+        Ouverture
+    </span>
+</div>
+
+<div class="example">
+<ul>
+<li><b>Alimenter :</b> énergie électrique du réseau</li>
+<li><b>Distribuer :</b> relais commandé</li>
+<li><b>Convertir :</b> moteur (électrique → mécanique)</li>
+<li><b>Transmettre :</b> bras mécanique</li>
+<li><b>Action :</b> ouverture / fermeture</li>
+</ul>
+</div>
+
+<h2>3. Exemple riche : Voiture électrique</h2>
+
+<div class="diagram">
+    <span class="box alim">
+        <i class="fa-solid fa-car-battery"></i>
+        Batterie
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box dist">
+        <i class="fa-solid fa-sliders"></i>
+        Variateur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box conv">
+        <i class="fa-solid fa-gear"></i>
+        Moteur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box trans">
+        <i class="fa-solid fa-gear"></i>
+        Transmission
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box act">
+        <i class="fa-solid fa-road"></i>
+        Déplacement
+    </span>
+</div>
+
+<h2>4. Exemple riche : Lampe LED</h2>
+
+<div class="diagram">
+    <span class="box alim">
+        <i class="fa-solid fa-battery-half"></i>
+        Pile
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box dist">
+        <i class="fa-solid fa-light-switch"></i>
+        Interrupteur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box conv">
+        <i class="fa-solid fa-lightbulb"></i>
+        LED
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box act">
+        <i class="fa-solid fa-sun"></i>
+        Éclairage
+    </span>
+</div>
+
+<h2>5. Exemple riche : Perceuse électrique</h2>
+
+<div class="diagram">
+    <span class="box alim">
+        <i class="fa-solid fa-plug"></i>
+        Batterie / Secteur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box dist">
+        <i class="fa-solid fa-hand-point-up"></i>
+        Gâchette
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box conv">
+        <i class="fa-solid fa-gear"></i>
+        Moteur
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box trans">
+        <i class="fa-solid fa-gears"></i>
+        Engrenages
+    </span>
+    <span class="arrow">➜</span>
+
+    <span class="box act">
+        <i class="fa-solid fa-screwdriver"></i>
+        Perçage
+    </span>
+</div>
+
+<h2>6. Méthode Bac STI2D</h2>
+
+<ul>
+<li>✔ Identifier la source d’énergie</li>
+<li>✔ Suivre le parcours de l’énergie</li>
+<li>✔ Associer chaque composant à un bloc</li>
+<li>✔ Justifier avec un verbe : alimenter, convertir…</li>
+</ul>
+
+<div class="footer">
+Support pédagogique STI2D – Chaîne d’Énergie<br>
+© M. BLORFAN – Usage éducatif
+</div>
+
+</body>
+</html>
